@@ -1,17 +1,17 @@
 # Tone Forge
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/tone-forge/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/tone-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/tone-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/tone-forge/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/tone-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/tone-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/tone-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/tone-forge/)
 
-> Patch, play, and refine a modular synthesizer in a live graph.
+> Patch oscillators, filters, and FX in a visual modular synth—standalone & VST3.
 
-Free Community Edition of a modular software synthesizer with a patch graph, audio and modulation routing, filters, envelopes, and effects.
+Free Community Edition modular software synthesizer (standalone and DAW VST3) — patch oscillators, filters, envelopes, LFOs, and effects in a readable live audio graph.
 
 Wire oscillators, filters, and modulators in a clean visual node graph on Windows, macOS, and Linux. Audition notes as you patch, inspect the live output waveform scope, and shape the stereo effects chain right beneath the graph—standalone and VST3.
 
 **Tone Forge Community Edition is free to download and use.** Full modular patch graph, live audio auditioning, MIDI keyboard performance, stereo output effects, and the DAW VST3 instrument plugin free forever across Windows, macOS, and Linux.
 
-[Download Community Edition](https://hannes-software.com/tone-forge/download/) · [Product guide](https://hannes-software.com/tone-forge/) · [Help](https://hannes-software.com/tone-forge/help/) · [Report a bug](https://github.com/hannes-wan/tone-forge-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/tone-forge/download/) · [Watch demo](https://hannes-software.com/watch/tone-forge/) · [Product guide](https://hannes-software.com/tone-forge/) · [Help](https://hannes-software.com/tone-forge/help/) · [Report a bug](https://github.com/hannes-wan/tone-forge-official/issues/new?template=bug_report.yml)
 
 ## Download Tone Forge 0.1.5
 
@@ -28,6 +28,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Tone Forge exists
