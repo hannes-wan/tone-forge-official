@@ -1,7 +1,8 @@
 **Tone Forge Community Edition is free to download and use.**
 
-Tone Forge 0.1.5 refines the modular synthesizer rack and VST3/AU plugin suite with resizable SplitPane studio proportions, mix-core output staging, and sound-design presets.
+Real-time modular DSP and host hardening for the Tone Forge patch-graph synthesizer across VST3, Audio Unit, and standalone.
 
-- Integrates Audio Unit (au-core) and VST3 plugin parameter parity with the standalone modular synthesis engine, oscillators, filters, and envelopes.
-- Refines mix-core master staging, draggable SplitPane modular patch-graph audio routing, and 10-language label clarity.
-- Synchronizes native desktop installers and Store packages on version 0.1.5.
+- Hardened Tone Forge modular synthesizer oscillators, filters, envelopes, audio routing, modulation, and effects with NaN/denormal guards and zero audio-thread locks.
+- Strengthened patch graph rendering, VST3 and Audio Unit host editor lifecycles, and bounded atomic patch and binding file IO across Windows, macOS, and Linux.
+
+For features and platform downloads, see the official [Tone Forge product page](https://hannes-software.com/tone-forge/).
