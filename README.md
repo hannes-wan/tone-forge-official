@@ -1,364 +1,184 @@
-# Tone Forge — Free Offline Modular Synth VST, macOS AU & Visual Modular Synthesizer
+# Tone Forge
 
-<div align="center">
+[![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/tone-forge/download/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/tone-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/tone-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/tone-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/tone-forge/)
 
-<h3>Patch oscillators, resonant filters, 6-segment envelopes, LFOs, and stereo output effects on a readable live node graph — 28 free node types, 22 effects, 15 factory sounds, and a real-time oscilloscope in standalone, VST3, and macOS AU.</h3>
+> Patch oscillators, filters, and envelopes in a live visual modular synth—VST3, AU & standalone.
 
-![Community Edition Free — No Account](https://img.shields.io/badge/Community%20Edition-Free%20%E2%80%A2%20No%20Account-10b981?style=for-the-badge)
-![Native Rust DSP — Offline Desktop](https://img.shields.io/badge/Engine-Native%20Rust%20%E2%80%A2%20Offline-8b5cf6?style=for-the-badge)
-![Free VST3 / macOS AU / Standalone](https://img.shields.io/badge/Formats-Standalone%20%2F%20VST3%20%2F%20AU-2563eb?style=for-the-badge)
-![28 Free Nodes / 38 Total Modules](https://img.shields.io/badge/Graph-28%20Free%20%2F%2038%20Total%20Nodes-d97706?style=for-the-badge)
-![22 Free FX / 15 Free Sounds / 40 Total](https://img.shields.io/badge/Library-22%20FX%20%E2%80%A2%2015%20Free%20%2F%2040%20Sounds-0f766e?style=for-the-badge)
-![61-Key + MIDI + Live Oscilloscope](https://img.shields.io/badge/Play-61--Key%20%2B%20MIDI%20%2B%20Scope-475569?style=for-the-badge)
+Free Community Edition modular synth VST, macOS AU, and standalone virtual modular synthesizer. Patch 28 node types, 22 effects, and 15 sounds live offline.
 
-[![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/tone-forge/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/tone-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/tone-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/tone-forge/download/)
+Connect an oscillator to a filter and see the waveform change as you play. Start with 28 node types and 15 free sounds, standalone or as a plugin.
 
-**[Download Community Edition](https://hannes-software.com/tone-forge/download/)** · [Watch demo](https://hannes-software.com/watch/tone-forge/) · **[Audio Demos: 3,600 Hz vs 520 Hz](https://hannes-software.com/tone-forge/#media-samples)** · **[Browser Synthesizer](https://hannes-software.com/tools/online-synthesizer/)**
+**Tone Forge Community Edition is free to download and use.** Try a short bass note, then lengthen the envelope. Listen to how the filter changes the attack as you play different notes.
 
-[Why Tone Forge](#why-tone-forge) · [Compare](#how-tone-forge-compares-to-vcv-rack-cardinal-and-vital) · [Patch Graph](#visual-modular-patch-graph) · [First 3 Patches](#learn-modular-synthesis-your-first-3-patches) · [Nodes & Macros](#node-catalog-output-fx-and-macros) · [DAW Setup](#daw-vst3-au-and-midi-setup) · [Editions](#community-edition-vs-optional-licensed-editions) · [Downloads](#downloads) · [FAQ](#frequently-asked-questions)
+[Download Community Edition](https://hannes-software.com/tone-forge/download/) · [Watch demo](https://hannes-software.com/watch/tone-forge/) · [Product guide](https://hannes-software.com/tone-forge/) · [Help](https://hannes-software.com/tone-forge/help/) · [Report a bug](https://github.com/hannes-wan/tone-forge-official/issues/new?template=bug_report.yml)
 
-![Tone Forge visual node-graph modular synthesizer patching two oscillators via red and yellow cables through mixer and filter to output.](https://images.hannes-software.com/assets/tone-forge/screenshots/oscillator-graph-01-adbfd24334.webp)
+## Download Tone Forge 0.1.13
 
-<sub><strong>Tone Forge</strong> visual <strong>modular synth VST</strong> &amp; standalone workbench — trace audio cables (oscillators → mixer → filter → output) separately from modulation leads, edit live parameters in the inspector, and press <strong>Arrange</strong> anytime to keep your patch legible.</sub>
-
-</div>
-
----
-
-> [!TIP]
-> **Hear live modular synthesis in 10 seconds — no MIDI controller required:** Open **Tone Forge**, load **Classic subtractive** from the 15 free factory sounds, click **Start audio**, and press **Hold to audition C4** (or play the 61-key onscreen / 2-octave computer keyboard). Select the **Lowpass** filter and sweep **Cutoff** downward while watching the live oscilloscope smooth sharp sawtooth harmonics into a warm sine wave in real time.
-
----
-
-## Why Tone Forge?
-
-Sound designers, producers, and students looking for a **modular synth VST** or trying to **learn modular synthesis** usually hit one of two walls: Eurorack emulators that turn a simple two-oscillator bass patch into a tangled spaghetti wall (or lock DAW VST3 hosting behind a separate upgrade), or fixed-architecture soft synths that hide how oscillators, filters, and envelopes actually wire together.
-
-**Tone Forge** is a native **modular software synthesizer** designed for instant visual clarity both standalone and inside your DAW:
-
-- **Readable node graph instead of cable spaghetti:** Audio routing flows cleanly left-to-right alongside color-coded modulation cables and a right-hand parameter inspector — click **Arrange** anytime to tidy complex patches automatically.
-- **Free VST3, macOS AU, and standalone out of the box:** Unlike Eurorack platforms where the free edition is standalone-only, **Tone Forge Community Edition** includes native **VST3** (Windows, macOS, Linux), **Audio Unit (AU)** (macOS), and standalone with **28 node types**, **22 output effects**, and **15 factory sounds**.
-- **Built for learning AND real DAW production:** Start with **Classic subtractive**, **FM bell**, and **Ladder bass**, watch the stereo waveform oscilloscope react to every knob turn, and assign **color-coded numbered performance macros** (v0.1.10) for fast DAW automation.
-- **Dedicated stereo Output effects lane:** Keep Reverb, Delay, and EQ cleanly separated beneath the synthesis graph so you can bypass wet space at matched loudness without cluttering your oscillator wiring.
-- **Zero DRM launcher, zero cloud account, zero subscription:** Runs 100% locally in native Rust on Windows, macOS (Apple Silicon & Intel), and Linux with full DAW project state recall.
-
----
-
-## How Tone Forge Compares to VCV Rack, Cardinal, and Vital
-
-Searching for alternatives to **VCV Rack** or comparing **Cardinal Modular Synth**, **Vital**, **Surge XT**, and **Voltage Modular**? Each excels at a different workflow:
-
-| Synth | Paradigm | Free DAW Plugin (VST3/AU) | Linux Native | Readable Node Graph | Live Scope + Macros | Wavetable / Granular / Scala | Account / Launcher |
-| --- | --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Tone Forge** | Visual Node Graph | ✅ Free VST3 + AU | ✅ AppImage + VST3 | ✅ Auto-Arrange | ✅ Built In | ✅ Pro / Team | ✅ None |
-| **VCV Rack** | Eurorack Skiff | ❌ Paid Pro Only | ✅ Native | ⚠️ Freeform Cables | ⚠️ Via Modules | ⚠️ Via Modules | ⚠️ VCV Library |
-| **Cardinal** | Fixed Open Eurorack | ✅ Free VST3 / CLAP | ✅ Native | ⚠️ Freeform Cables | ⚠️ Via Modules | ⚠️ Fixed Pack | ✅ None |
-| **Vital** | Fixed Wavetable | ✅ Free VST3 + AU | ✅ Native | ❌ Fixed Routing | ✅ Built In | ✅ Wavetable | ⚠️ Optional Login |
-| **Surge XT** | Hybrid Fixed Synth | ✅ Free VST3 / CLAP | ✅ Native | ❌ Fixed Routing | ✅ Built In | ✅ WT + Scala | ✅ None |
-| **Voltage Modular** | Eurorack Skiff | ✅ Nucleus Free | ❌ Win / macOS | ⚠️ Freeform Cables | ⚠️ Via Modules | ⚠️ Add-On Modules | ❌ Account / Sync |
-
-[Read our full comparison: modular synth VST3 vs. standalone workflow →](https://hannes-software.com/tone-forge/help/compare-modular-synth-vst-plugins/)
-
-> [!NOTE]
-> **Honest scope boundary:** Tone Forge is a **self-contained visual node-graph synthesizer** focused on clean synthesis pedagogy, fast custom patching, and zero-friction DAW hosting. It does **not** load third-party Eurorack/VCV module plugins and does **not** emulate physical Eurorack rack faceplates. If you want thousands of community-built Eurorack skiff modules, **VCV Rack** and **Cardinal** shine there; if you want a compact, readable **virtual modular synth** with free native VST3/AU hosting, an oscilloscope, and clean modulation routing right out of the box, Tone Forge gets you playing in seconds.
-
----
-
-## Visual Modular Patch Graph
-
-Every **Tone Forge** patch separates the **audio path** (oscillators → mixer → filter → output effects) from **modulation leads** (6-segment function envelopes, LFOs, and color-coded macros) so you can diagnose any silent or static patch in seconds:
-
-```text
-MIDI / 61-Key / QWERTY
-          │
-          ▼
-   Osc 1     Osc 2
-  (Saw/FM)  (Sub/WT*)
-     └────┬────┘
-          ▼
-        Mixer
-          │
-          ▼
-  ┌─ Resonant Filter ◄─┐
-  │  (LP/BP/HP/Bank)   │
-  │                    │
-  │  6-Seg Envelope ───┘
-  │  + LFO / Macros
-  ▼
-  Stereo Output FX Strip
-  (EQ · Delay · Reverb)
-          │
-          ▼
-   Live Oscilloscope
-  Standalone · VST3 · AU
-```
-
-<sub><code>*</code> Community Edition unlocks <strong>28 node types</strong> and <strong>22 output effects</strong> (oscillators, FM, filters, 6-segment envelopes, LFOs, routing, EQ/delay/reverb). <strong>Wavetable</strong>, <strong>Granular</strong>, <strong>Additive</strong>, <strong>Spectral Morphing</strong>, <strong>Sample Player</strong>, <strong>Step Sequencer</strong>, and <strong>Scala</strong> tuning import unlock in Professional / Team.</sub>
-
----
-
-## Learn Modular Synthesis: Your First 3 Patches
-
-**What is a modular synthesizer?** Instead of hiding signal routing inside fixed tabs, you connect raw building blocks directly so every audible change has a visible cable explaining *why* it happened. Try these three hands-on exercises using the free **Community Edition** bank (all with **Hold to audition C4** or a USB MIDI keyboard):
-
-### Patch 1 — Subtractive Cutoff & Resonance Sweep (`Classic subtractive`)
-
-1. Load **Classic subtractive** (or wire one **Saw** oscillator → **Gain / Mixer** → **Lowpass Filter** → **Output**). A saw wave carries rich upper harmonics that give a filter clear work to do.
-2. Click **Start audio**, hold **C4**, and note the starting cutoff (around `1.2 kHz`). Watch the sharp teeth on the oscilloscope.
-3. Lower **Cutoff** and hold **C4** again — compare our live online recordings **[Bright lead (`3,600 Hz`) vs. Soft lead (`520 Hz`)](https://hannes-software.com/tone-forge/#media-samples)**.
-4. Raise **Resonance** gently in small steps while sweeping **Cutoff** to hear a narrow emphasized harmonic peak track across the spectrum, and test **Key tracking around MIDI 60** so higher notes open naturally.
-
-![Tone Forge live filter audition showing band levels on the filter bank and live stereo waveform oscilloscope above color-coded macros.](https://images.hannes-software.com/assets/tone-forge/screenshots/live-filter-audition-01-e6fe0d76f1.webp)
-
-<sub><strong>Live Filter Audition &amp; Oscilloscope</strong> — hold <code>C4</code> while sweeping cutoff, resonance, or filter-bank levels and watch upper harmonics reshape on the output scope above the color-coded performance macros.</sub>
-
-### Patch 2 — Turn a Held Note Into a Punchy Pluck (`Six-Segment Envelope`)
-
-1. Load **Ladder bass** or **Modular Gated multi-segment motion**, or click **Add module** → insert a **Function Generator** and drag a blue modulation cable from its output to your filter’s **Cutoff** modulation input.
-2. Set the filter’s static cutoff baseline in the middle of its audible range so the envelope has room to travel upward and back down.
-3. In the **Envelope overview**, give segment 1 a **short opening rise** (crisp accent) and segment 2 a **medium decay** (pluck settle), then compare a short tap vs. a held **C4** to hear how the gated release responds to key length.
-
-![Tone Forge six-segment function generator with all six stages visible and blue modulation cable routed to filter cutoff.](https://images.hannes-software.com/assets/tone-forge/screenshots/function-envelope-01-6107add547.webp)
-
-<sub><strong>Six-Segment Function Generator</strong> — sculpt multi-stage attack, decay, and release contours visually and route them cleanly to filter cutoff, pitch, or gain.</sub>
-
-### Patch 3 — FM Metallic Strike & Dry vs. Wet Space (`FM bell` + Output Reverb)
-
-1. Load **FM bell** from the free bank to trace how one oscillator modulates another oscillator’s frequency via a short envelope — creating a bright percussive chime that decays into a pure sustained pitch.
-2. Under **Output effects** below the graph, click **Add effect → Reverb**. Start with short **Decay** and modest **Mix**, play a short **C4** with a pause afterward, and toggle **Bypass** at matched output level to check whether reverb tails smear the next note.
-3. Insert an **EQ** before vs. after **Reverb** in the serial strip to hear how upstream EQ shapes what excites the reverb tail while downstream EQ sculpts the combined stereo output.
-
-![Tone Forge reverb pedal opened in the stereo Output effects lane below the modular patch graph.](https://images.hannes-software.com/assets/tone-forge/screenshots/output-reverb-01-9813fc1b20.webp)
-
-<sub><strong>Stereo Output Effects Lane</strong> — keep reverb, echo, and tone shaping cleanly beneath your modular patch graph with instant dry/wet bypass comparison.</sub>
-
-[Build your first modular patch →](https://hannes-software.com/tone-forge/help/build-a-first-modular-patch/) · [Filter cutoff & resonance exercise →](https://hannes-software.com/tone-forge/help/filter-cutoff-and-resonance/) · [Envelope modulation guide →](https://hannes-software.com/tone-forge/help/shape-a-patch-with-an-envelope/) · [Dry vs. wet output FX →](https://hannes-software.com/tone-forge/help/compare-dry-and-wet-synth-effects/)
-
----
-
-## Node Catalog, Output FX and Macros
-
-### Free Community Synthesis Core vs. Expanded Pro / Team Lab
-
-| Area | Community Edition (Free) | Professional & Team Additions |
+| Platform | Package | Use it when |
 | --- | --- | --- |
-| **Modular Node Types (`28` → `38`)** | Classic oscillators (Saw, Sine, Square, Triangle, FM), mixers, multimode & ladder filters, filter bank, 6-segment function envelopes, LFOs, gain, routing & modulation | **Wavetable**, **Granular**, **Additive**, **Spectral Morphing**, **Sample Player**, **Step Sequencer** & expanded modulation sources |
-| **Output Effects Strip (`22` → `30`)** | 22 built-in stereo output effects including Reverb, Echo/Delay, EQ, chorus & dynamics with instant dry/wet bypass | Expanded **30 effects** palette for ambient, rhythmic, and experimental sound design |
-| **Factory Patch Library (`15` → `40`)** | **15 factory sounds** including `Classic subtractive`, `FM bell`, `Ladder bass`, and `Modular Gated multi-segment motion` | **40 factory sounds** including the 12 v0.1.10 patches (`Felt Tines`, `Dub Anchor`, `Halo Strings`, and more) |
-| **Performance Controls** | 61-key onscreen keyboard, 2-octave computer keyboard, external USB MIDI, live oscilloscope, **color-coded numbered macros** (v0.1.10) | Full custom **sample**, **wavetable**, and **Scala (`.scl`) microtonal tuning** import + personal patch & sound library saving |
-
----
-
-## DAW VST3, AU and MIDI Setup
-
-### Running the Same Modular Synth Graph in REAPER, Ableton Live, Logic Pro, FL Studio, Bitwig, or Ardour
-
-1. **Create a MIDI / Instrument track** in your DAW (not an audio track — Tone Forge is a virtual synthesizer triggered by MIDI notes).
-2. **Insert Tone Forge (`VST3` on Windows/macOS/Linux, or `AU` on macOS)** as the track’s instrument.
-3. **Test on a mixed-length MIDI loop:** Draw one long sustained bar followed by three short staccato notes and loop it while editing your envelope release and filter cutoff — this immediately reveals whether a lush bass release collides with rapid notes.
-4. **Automate color-coded performance macros:** Map your DAW’s automation lanes or hardware MIDI CC knobs to Tone Forge’s numbered macros so filter sweeps, FM index, and reverb sends stay fast and readable when reopening sessions months later.
-5. **Independent DAW project recall:** Your DAW saves the complete patch graph state inside the project file even in **Community Edition**, while **Professional** and **Team** let you save and reload portable patch files and custom sound libraries across standalone and DAW sessions.
-
----
-
-## Community Edition vs. Optional Licensed Editions
-
-**Tone Forge Community Edition is free to download and use** on Windows, macOS, and Linux — standalone and as a DAW plugin — with zero account or time limit:
-
-| Capability | Community Edition (Free) | Professional & Team (Optional Licensed) |
-| --- | :---: | :---: |
-| **Standalone App + VST3 (Win/macOS/Linux) + AU (macOS)** | ✅ Included | ✅ Included |
-| **Modular Synthesis Node Types** | ✅ **28 node types** | ✅ **All 38 node types** (Wavetable, Granular, Additive, Spectral Morph, Sample Player, Step Sequencer) |
-| **Stereo Output Effects in Menu** | ✅ **22 effects** | ✅ **30 effects** |
-| **Factory Sound Bank** | ✅ **15 factory sounds** | ✅ **40 factory sounds** |
-| **61-Key Keyboard, USB MIDI, Oscilloscope & Color Macros** | ✅ Included | ✅ Included |
-| **DAW Project State Save & Recall** | ✅ Included | ✅ Included |
-| **Custom Sample, Wavetable & Scala (`.scl`) Tuning Import** | — | ✅ Included |
-| **Save & Load Personal Patch Files & Sound Libraries** | — | ✅ Included |
-
-[Compare desktop licensing details on hannes-software.com →](https://hannes-software.com/tone-forge/license/)
-
----
-
-<div id="downloads"></div>
-
-## Download Tone Forge 0.1.12
-
-Tone Forge Community Edition is free to download and use.
-
-- **Linux x64 (AppImage)** [tone-forge-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.12/tone-forge-0.1.12-linux-x64.AppImage) · 53.9 MiB
-- **macOS universal** [tone-forge-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.12/tone-forge-0.1.12-macos-universal.dmg) · 122.0 MiB
-- **Windows x64** [tone-forge-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.12/tone-forge-0.1.12-windows-x64-setup.exe) · 60.3 MiB
-
-[SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/tone-forge/download/)
-
-<details>
-<summary><strong>Platform Install Paths (VST3 / AU) &amp; SHA-256 Checksum Verification (Click to Expand)</strong></summary>
-
-<br>
-
-Every official release ships with a verified [`SHA256SUMS`](SHA256SUMS) manifest:
-
-- **Windows (`x64` `.exe`):** Direct NSIS installer (`Windows 10` / `Windows 11`). Also listed on the Microsoft Store. Installs the standalone app and `ToneForge.vst3` under `%LOCALAPPDATA%\Programs\Common\VST3` (add that folder to your DAW’s VST3 scan paths and rescan if needed). Verify via PowerShell:
-  `Get-FileHash .\tone-forge-*-windows-x64-setup.exe -Algorithm SHA256`
-- **macOS (`Universal` `.dmg` — Apple Silicon & Intel):** Developer ID signed, notarized, and stapled for `macOS 13.0+`. Drag **Tone Forge** to **Applications**, `ToneForge.vst3` to **VST3** (`/Library/Audio/Plug-Ins/VST3` or `~/Library/Audio/Plug-Ins/VST3`), and `ToneForge.component` to **Components** (`/Library/Audio/Plug-Ins/Components` or `~/Library/Audio/Plug-Ins/Components`) for Logic Pro / GarageBand AU hosts. Verify via Terminal:
-  `shasum -a 256 -c SHA256SUMS --ignore-missing`
-- **Linux (`x64` `.AppImage`):** Portable bundle for mainstream `x64` distros (`glibc 2.35+`, PipeWire / PulseAudio / ALSA) with native Linux VST3 support. Verify and launch via Terminal:
-  `sha256sum -c SHA256SUMS --ignore-missing && chmod +x tone-forge-*.AppImage && ./tone-forge-*.AppImage`
-
-</details>
-
----
-
-## Troubleshooting & Architecture
-
-<details>
-<summary><strong>Troubleshooting Matrix — Silent Patch, DAW MIDI Routing, Envelope Motion &amp; Audio Engine (Click to Expand)</strong></summary>
-
-<br>
-
-| Symptom | What to Check First | Exact Fix |
-| --- | --- | --- |
-| **Standalone plays fine, but the VST3/AU plugin is silent in my DAW** | Track type (MIDI vs. Audio) | Load Tone Forge on a **MIDI / Instrument track** rather than an audio track so MIDI notes trigger the oscillator graph, and confirm MIDI arm/monitoring is on. |
-| **Oscilloscope stays completely flat when holding C4** | Audio engine toggle & audio cable chain | Click **Start audio** in the top bar, then trace cables left-to-right from oscillator → mixer → filter → output and verify gain/mixer levels aren’t at zero. |
-| **Oscilloscope moves, yet I hear no sound** | OS output device & volume | Check your selected audio output device in Tone Forge settings and confirm system / headphone volume is up. |
-| **Moving the filter envelope makes zero audible difference** | Modulation cable, amount & filter baseline | Confirm the envelope’s output connects to the filter’s cutoff modulation port, raise modulation amount, and move the filter’s static cutoff into the middle audible range so it has room to sweep. |
-| **Reverb makes fast bass phrases sound muddy** | Output effects decay & bypass check | Shorten Reverb **Decay**, lower **Mix**, or place an **EQ** high-pass upstream in the **Output effects** strip before Reverb. |
-| **Linux AppImage does not launch on double-click** | Execute permission or missing `libfuse2` | Run `chmod +x tone-forge-*.AppImage && ./tone-forge-*.AppImage` (or pass `--appimage-extract-and-run`). |
-
-</details>
-
-<details>
-<summary><strong>Under the Hood — Native Rust Synthesis Engine, Live Graph Editing &amp; Offline Privacy (Click to Expand)</strong></summary>
-
-<br>
-
-- **Unified standalone & plugin DSP graph:** The standalone workbench, VST3 instrument, and macOS Audio Unit run one shared native Rust synthesis engine with real-time cable edits while audio runs — zero Electron or WebView shell.
-- **Clean separation of graph vs. stereo FX:** Keeping post-synthesis effects in a dedicated serial Output strip preserves graph readability for classroom teaching and complex production patches alike.
-- **100% local & privacy-first:** Synthesis, MIDI playback, oscilloscope rendering, and DAW recall run locally on Windows, macOS, and Linux without cloud accounts or DRM dongles.
-
-</details>
-
----
-
-## Frequently Asked Questions
-
-<details open>
-<summary><strong>1. What are the best alternatives to VCV Rack for modular synthesis inside a DAW?</strong></summary>
-
-<br>
-
-If you want a **free modular synth VST** that runs directly inside Ableton Live, Logic Pro, REAPER, FL Studio, Bitwig, or Ardour without paying extra for plugin hosting (VCV Rack Free is standalone-only), **Tone Forge**, **Cardinal**, and **Surge XT** (hybrid fixed architecture) are strong local options. **Tone Forge** stands out when you want a **clean visual node graph** (no sprawling Eurorack cable tangle), an integrated stereo oscilloscope, color-coded macros, and identical standalone + **VST3** + macOS **AU** hosting across Windows, macOS, and Linux.
-
-</details>
-
-<details open>
-<summary><strong>2. How does Cardinal Modular Synth compare to Tone Forge and other modular synth options?</strong></summary>
-
-<br>
-
-**Cardinal** packages a large fixed set of open-source Eurorack modules in a classic VCV-style rack interface — ideal if you already think in hardware Eurorack HP panels. **Tone Forge** takes a modern **node-graph** approach built from scratch: left-to-right audio wiring, separate modulation cables, one-click **Arrange**, a dedicated stereo **Output effects** strip, a 61-key onscreen keyboard, and built-in **Hold C4** auditioning so beginners and DAW producers can build and read patches fast.
-
-</details>
-
-<details open>
-<summary><strong>3. What is included free in Tone Forge Community Edition vs. Professional &amp; Team?</strong></summary>
-
-<br>
-
-**Community Edition** is free to download and use and includes the standalone app, native **VST3** (Windows/macOS/Linux), macOS **AU**, **28 node types**, **22 output effects**, **15 factory sounds**, the 61-key keyboard, external USB MIDI input, live oscilloscope, and DAW project state recall. **Professional** (1 device) and **Team** (up to 3 devices) expand the synthesizer to **38 node types** (adding Wavetable, Granular, Additive, Spectral Morphing, Sample Player, and Step Sequencer), **30 effects**, **40 factory sounds**, custom sample/wavetable/Scala tuning import, and saving/loading personal patch libraries.
-
-</details>
-
-<details>
-<summary><strong>4. Can I patch cables and tweak filter or envelope parameters while audio is playing?</strong></summary>
-
-<br>
-
-Yes. Click **Start audio**, hold **C4** (or loop a MIDI clip in your DAW), and wire oscillators, sweep filter cutoff/resonance, or reshape six-segment function envelopes live while watching the oscilloscope react immediately without interrupting audio.
-
-</details>
-
-<details>
-<summary><strong>5. Does Tone Forge support wavetable synthesis, granular synthesis, and Scala microtonal tunings?</strong></summary>
-
-<br>
-
-Yes — **Wavetable**, **Granular**, **Additive**, **Spectral Morphing**, **Sample Player**, **Step Sequencer**, and custom **Scala (`.scl`) tuning file** import are all built into **Tone Forge Professional and Team**. You can drop a short audio recording straight into a playable keyboard patch or explore non-12-TET scales offline.
-
-</details>
-
-<details>
-<summary><strong>6. Is Tone Forge good for learning modular synthesis as a beginner?</strong></summary>
-
-<br>
-
-Yes — Tone Forge was built to make synthesis transparent. Start with the three free starter presets (**Classic subtractive**, **FM bell**, and **Ladder bass**), follow our guided [first patch](https://hannes-software.com/tone-forge/help/build-a-first-modular-patch/), [filter cutoff](https://hannes-software.com/tone-forge/help/filter-cutoff-and-resonance/), and [envelope shaping](https://hannes-software.com/tone-forge/help/shape-a-patch-with-an-envelope/) exercises, or try quick oscillator waves in our browser **[Online Synthesizer](https://hannes-software.com/tools/online-synthesizer/)** before installing.
-
-</details>
-
-<details>
-<summary><strong>7. Does Tone Forge run natively on Linux and Apple Silicon Macs?</strong></summary>
-
-<br>
-
-Yes. Official downloads include a signed and notarized **macOS Universal DMG** (Apple Silicon & Intel, standalone + `VST3` + `AU`), a **Windows x64 installer** (standalone + `VST3`), and a **Linux x64 AppImage** (standalone + native Linux `VST3`).
-
-</details>
-
-<details>
-<summary><strong>8. Can I keep my patch inside a DAW song in Community Edition?</strong></summary>
-
-<br>
-
-Yes. DAW host project state saving and recall work independently of license status, so reopening a DAW song restores the exact Tone Forge plugin patch used on that track. Exporting and managing standalone personal patch files and custom sound libraries across sessions unlocks in **Professional** and **Team**.
-
-</details>
-
-<details>
-<summary><strong>9. Why does Tone Forge not sound when I insert it on an audio track?</strong></summary>
-
-<br>
-
-Tone Forge is a **synthesizer instrument plugin**, not an audio track insert effect. Place it on a **MIDI / Instrument track** in your DAW so incoming MIDI notes trigger its oscillators and envelopes.
-
-</details>
-
-<details>
-<summary><strong>10. Does Tone Forge require a subscription, iLok, or cloud account?</strong></summary>
-
-<br>
-
-No. **Community Edition** works completely offline with no account, no iLok dongle, and no subscription. Optional **Professional** and **Team** editions have no recurring subscription.
-
-</details>
-
----
-
-## Explore More Offline Music Apps & Free Web Tools
-
-Every app in the Hannes Software desktop suite runs **100% locally** on Windows, macOS, and Linux:
-
-| Tool | What It Does | Link |
-| --- | --- | --- |
-| **Type Piano** *(100% Free)* | 88-key virtual grand piano app with 4 engines, live chords & USB MIDI | [hannes-software.com/type-piano/](https://hannes-software.com/type-piano/) |
-| **Type Pad** *(100% Free)* | 16-pad typing drum machine, step sequencer & DAW VST3/AU plugin | [hannes-software.com/type-pad/](https://hannes-software.com/type-pad/) |
-| **Key Weave** | Chord-driven keyboard accompaniment generator & DAW companion | [hannes-software.com/key-weave/](https://hannes-software.com/key-weave/) |
-| **Vocal Forge** | Offline 21-module vocal chain rack (de-esser, opto comp, reverb, VST3/AU) | [hannes-software.com/vocal-forge/](https://hannes-software.com/vocal-forge/) |
-| **Thump Forge** | Offline bass amp sim, Vintage SVT preamp & parallel compression (VST3/AU) | [hannes-software.com/thump-forge/](https://hannes-software.com/thump-forge/) |
-| **Bus Forge** | Offline mix-bus & mastering VST3/AU rack with LUFS & true-peak meters | [hannes-software.com/bus-forge/](https://hannes-software.com/bus-forge/) |
-| **Free Browser Tools** | [Online Synthesizer](https://hannes-software.com/tools/online-synthesizer/) · [Tone Generator](https://hannes-software.com/tools/tone-generator/) · [Note Frequency Chart](https://hannes-software.com/tools/note-frequency-chart/) · [BPM to ms](https://hannes-software.com/tools/bpm-to-ms/) | [All Web Tools](https://hannes-software.com/tools/) |
-
----
+| Linux x64 (APPIMAGE) | [tone-forge-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.13/tone-forge-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [tone-forge-0.1.13-macos-universal.dmg](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.13/tone-forge-0.1.13-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [tone-forge-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/tone-forge-official/releases/download/v0.1.13/tone-forge-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
+
+Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/tone-forge/download/).
 
 ## System requirements
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE. New releases ship as AppImage.
 - **macOS:** a current 64-bit macOS release.
+- **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
-## Community, Support & Legal
+## Why Tone Forge exists
 
-[Tone Forge help](https://hannes-software.com/tone-forge/help/) · [Report a bug](https://github.com/hannes-wan/tone-forge-official/issues/new?template=bug_report.yml) · [Private support](mailto:support@hannes-software.com) · [Security reports](SECURITY.md)
+Tone Forge is a cross-platform visual modular synthesizer for sound design, synthesis lessons, and custom patching—available both standalone and as a DAW VST3 plugin on Windows, macOS, and Linux.
 
-Hannes Software publishes Tone Forge installers here. The [software license](LICENSE.md) covers use and redistribution.
+> **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
+
+### Build a synth patch one cable at a time
+
+Start with a sound you like, then trace the cables to find the oscillator, filter and modulation that give it its character.
+
+### Patch the signal path
+
+Follow each oscillator through the mixer, filter and output. Inspect a module by selecting it in the graph.
+
+### Design the motion
+
+Edit the contour of a multisegment function generator and route it to a parameter such as filter cutoff.
+
+### Audition while you edit
+
+Hold C4 or play through a configured MIDI input. Compare parameter changes against the same note and watch the stereo monitor.
+
+### Process the output
+
+Add a stereo effect after the synth graph. Open its controls in the details panel and compare the sound with processing bypassed.
+
+### Shape a bass sound
+
+- Route an oscillator through a low-pass filter. Send a short envelope to the cutoff so the first part of the note comes through.
+- Play the same note on the onscreen keyboard and watch the waveform change on the scope.
+
+### Make a sustained chord move
+
+- Use a slow oscillator to vary the filter. Raise the modulation depth until the movement carries across the chord.
+- Compare the patch dry and with effects before saving it.
+
+### Load the synth in your DAW
+
+- The free synth includes 28 node types, 15 sounds, MIDI input and VST3 or AU on macOS.
+- Pro adds wavetable and granular synthesis, sample import, alternate tunings and a step sequencer.
+
+## Try a first workflow
+
+### Trace the audio path and establish a reference note
+
+Find the source, mixer, filter, and output in the starting sound. Select the oscillator and open its controls while following the audio connections through the graph. Start the audio engine and audition C4 at a comfortable level. Check the output monitor as you hold and release the same note. If the output stays quiet, trace the route to the output and check the source and gain levels before making more edits.
+
+### Hear a change in the source and filter
+
+Change the selected oscillator's waveform and play C4 again. The notes used for the comparison stay the same, so you can hear how the harmonic content of the source changes. Try the filter cutoff next and compare a few positions. Choose a setting that gives you an audible change with a modest turn. Check the edges into and out of the filter so the selected module is in the audio path you are actually hearing.
+
+### Audition an envelope and an output effect
+
+Connect an envelope to a modulation input on the filter or gain control. Compare a short attack with a slow one on the same note, then vary the release separately. Check the envelope's destination and modulation amount if the comparison is hard to hear. Once the dry patch is playing correctly, add a single output effect and audition a short phrase. Leave space between notes so you can hear what the effect does after the note ends.
+
+## Community Edition is genuinely useful
+
+- 28 node types, 22 effects in the menu and 15 factory sounds
+- 61-key keyboard, MIDI input and oscilloscope
+- VST3 · AU (macOS)
+- Windows · macOS · Linux
+
+Optional licensed workflows are available for people who need the expanded feature set. Licensing details belong on the website; the Community Edition remains the free way to evaluate and use the core product.
+
+## See the real desktop workflow
+
+### Live filter audition
+
+![Live filter audition — Tone Forge](https://images.hannes-software.com/assets/tone-forge/screenshots/live-filter-audition-01-e6fe0d76f1.webp)
+
+Hold C4 and adjust the band levels on the filter bank. The scope above the macros shows the output waveform.
+
+### Oscillators and audio routing
+
+![Oscillators and audio routing — Tone Forge](https://images.hannes-software.com/assets/tone-forge/screenshots/oscillator-graph-01-adbfd24334.webp)
+
+Red and yellow cables connect both oscillators to the mixer. The mix goes through the filter to the output.
+
+### Six-segment function generator
+
+![Six-segment function generator — Tone Forge](https://images.hannes-software.com/assets/tone-forge/screenshots/function-envelope-01-6107add547.webp)
+
+The function generator shows all six stages of the envelope. The blue cable routes the envelope to the filter’s cutoff input.
+
+### Reverb on the output bus
+
+![Reverb on the output bus — Tone Forge](https://images.hannes-software.com/assets/tone-forge/screenshots/output-reverb-01-9813fc1b20.webp)
+
+Open the reverb pedal in the output effects strip to adjust feedback decay, damping and the dry/wet mix.
+
+## Local-first by design
+
+Tone Forge is a desktop workflow. Your working files stay on the machine unless you deliberately export or share them. The product page documents the exact capability boundary so the focused workflow can be evaluated on real evidence.
+
+## Documentation
+
+- [Build and Audition Your First Modular Synth Patch](https://hannes-software.com/tone-forge/help/build-a-first-modular-patch/)
+- [Compare dry and wet output in Tone Forge](https://hannes-software.com/tone-forge/help/compare-dry-and-wet-synth-effects/)
+- [Modular synth VST3 or standalone? Try the same patch in both](https://hannes-software.com/tone-forge/help/compare-modular-synth-vst-plugins/)
+- [Hear filter cutoff and resonance in a modular synth](https://hannes-software.com/tone-forge/help/filter-cutoff-and-resonance/)
+- [Shape a synth patch with an envelope](https://hannes-software.com/tone-forge/help/shape-a-patch-with-an-envelope/)
+
+## Frequently asked questions
+
+> **Community scope:** Community Edition includes the standalone app, VST3 and macOS AU plugins, 28 node types, 22 effects, 15 factory sounds, a 61-key keyboard, external MIDI input, and a live oscilloscope. Professional and Team unlock 38 node types (adding wavetable, granular, additive, spectral morphing, and step sequencer), 30 effects, 40 factory sounds, sample/wavetable/Scala tuning import, and saving personal patches and sound libraries.
+
+<details>
+<summary><strong>Can I change the synth patch while audio is running?</strong></summary>
+
+Yes. Start audio, select an oscillator, filter, or envelope, and adjust parameters live in the inspector. Use Hold to audition C4 or a connected MIDI keyboard to compare your sound before and after every tweak.
+
+</details>
+
+<details>
+<summary><strong>Can I use a MIDI keyboard or DAW?</strong></summary>
+
+Yes. Play with an external MIDI keyboard or the built-in 61-key keyboard and watch the waveform on the oscilloscope. You can run Tone Forge standalone or load it as a plug-in inside your DAW.
+
+</details>
+
+<details>
+<summary><strong>Which Tone Forge installer should I download?</strong></summary>
+
+Choose the .exe installer for Windows x64, the universal .dmg for Mac or the .AppImage for Linux x64.
+
+</details>
+
+<details>
+<summary><strong>Which Tone Forge installer includes the VST3 plugin?</strong></summary>
+
+The website downloads include the standalone app and VST3 for Windows x64, macOS and Linux x64. The macOS disk image also includes an Audio Unit.
+
+</details>
+
+<details>
+<summary><strong>Can I use Tone Forge offline?</strong></summary>
+
+Yes. Synthesis, patching and MIDI playback run on your computer. The free edition needs no account. Website licenses require an internet connection for activation and periodic checks.
+
+</details>
+
+## Community, support, and security
+
+- Bugs: [open a structured bug report](https://github.com/hannes-wan/tone-forge-official/issues/new?template=bug_report.yml)
+- Ideas: [request a focused workflow improvement](https://github.com/hannes-wan/tone-forge-official/issues/new?template=feature_request.yml)
+- Product help: [documentation and troubleshooting](https://hannes-software.com/tone-forge/help/)
+- Private support: [support@hannes-software.com](mailto:support@hannes-software.com)
+- Security reports: follow [SECURITY.md](SECURITY.md); do not post sensitive files, credentials, patient data, or private captures in public issues.
+
+## Official repository
+
+This is the official public distribution and community repository for Tone Forge: verified release links, current screenshots, documentation routes, issue intake, and security guidance. Product development happens in a private workspace; public issues here are the right place to report reproducible product behavior and request focused improvements.

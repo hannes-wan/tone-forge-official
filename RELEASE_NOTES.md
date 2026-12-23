@@ -1,8 +1,8 @@
 **Tone Forge Community Edition is free to download and use.**
 
-Tone Forge 0.1.12: Localized preset header, crisp filter jack grid & balanced loudness.
+Tone Forge 0.1.13: Faster nonlinear synthesizer DSP, Windows 1 MB stack safety & DAW stability.
 
-- Displayed localized modular synthesizer factory preset titles in the top preset bar, separated stereo meter L/R labels cleanly, and arranged filters output jacks in a crisp two-row grid.
-- Maintained calibrated effects loudness and clean audio routing across standalone and VST3 builds with unified licensing runtime.
+- Eliminated large inline stack frames in the modular synthesizer patch graph to prevent Windows DAW 1 MB thread stack overflows and accelerated nonlinear oscillators, filters, and envelopes with unified FTZ/DAZ real-time denormal guards.
+- Hardened FL Studio unaligned VST3 host pointer handling, reused-buffer Win32 UI presentation, and Apple Silicon Logic Pro Audio Unit native window sizing across complex modulation, audio routing, and effects patches.
 
 For features and platform downloads, see the official [Tone Forge product page](https://hannes-software.com/tone-forge/).
